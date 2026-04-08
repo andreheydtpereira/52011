@@ -1,0 +1,1 @@
+PROMETEON 52.0.0 NÍVEL APP REAL\n\n- header compacto nível app\n- carrossel com rolagem nativa e snap central\n- cards compactados para mobile\n- dashboard compacto\n- topo pronto para usar logo-prometeon.png na raiz\n

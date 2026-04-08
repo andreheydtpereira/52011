@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manutenção Prometeon</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<header class="topbar topbar-prometeon app-header">
+  <div class="topbar-brand app-brand">
+    <img src="logo-prometeon.png" class="brand-logo" alt="Manutenção Prometeon"
+         onerror="this.style.display='none';document.getElementById('brandTitleFallback').style.display='block'">
+    <div id="brandTitleFallback" class="brand-title-fallback" style="display:none;">Manutenção Prometeon</div>
+  </div>
+  <div class="topbar-actions">
+    <button id="btnHome" class="btn btn-header" type="button">Início</button>
+  </div>
+</header>
+
+
+  <main class="page">
+
+    <section class="carousel-section carousel-section-perfect">
+      <button id="carouselPrev" class="carousel-nav" type="button">‹</button>
+
+      <div class="carousel-shell">
+        <div id="mainCarouselTrack" class="carousel-track">
+          <article class="func-card active card-dashboard" data-card="dashboard">
+            <div class="card-illustration"><img src="dashboard.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">VISÃO GERAL</div>
+              <div class="func-badge">dashboard</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-number" id="dashboardMainNumber">0</div>
+              <div class="func-label">PENDÊNCIAS ABERTAS</div>
+
+              <div class="func-mini-grid">
+                <button id="btnDashboardUPGR" class="func-mini kpi-setor-btn" type="button">
+                  <strong id="kpiUPGR">0</strong>
+                  <span>UPGR</span>
+                </button>
+                <button id="btnDashboardUPA" class="func-mini kpi-setor-btn" type="button">
+                  <strong id="kpiUPA">0</strong>
+                  <span>UPA</span>
+                </button>
+              </div>
+
+              <div class="func-desc">
+                Clique em UPGR ou UPA para abrir abaixo as pendências do setor.
+              </div>
+
+              <button id="btnAbrirDashboard" class="btn btn-primary func-open" type="button">
+                Abrir dashboard
+              </button>
+            </div>
+          </article>
+
+          <article class="func-card card-pendencias" data-card="nova-pendencia">
+            <div class="card-illustration"><img src="pendencias.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">AÇÃO</div>
+              <div class="func-badge">cadastro</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Cadastrar nova pendência</div>
+              <div class="func-desc">Registrar setor, área, máquina, criticidade, horas e tipo.</div>
+            </div>
+          </article>
+
+          <article class="func-card card-lista" data-card="lista-pendencias">
+            <div class="card-illustration"><img src="pendencias.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">CONTROLE</div>
+              <div class="func-badge">lista</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Lista de pendências</div>
+              <div class="func-desc">Filtros por setor, área, status, máquina e busca.</div>
+            </div>
+          </article>
+
+          <article class="func-card card-materiais" data-card="materiais">
+            <div class="card-illustration"><img src="materiais.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">APOIO</div>
+              <div class="func-badge">materiais</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Materiais</div>
+              <div class="func-desc">Módulo reservado para materiais e vínculos técnicos.</div>
+            </div>
+          </article>
+
+          <article class="func-card card-geracao" data-card="geracao">
+            <div class="card-illustration"><img src="geracao.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">PLANEJAMENTO</div>
+              <div class="func-badge">geração</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Gerar dia / semana</div>
+              <div class="func-desc">Distribuição e revisão do dia por manutentor.</div>
+            </div>
+          </article>
+
+          <article class="func-card card-dia" data-card="dia-manutentor">
+            <div class="card-illustration"><img src="dia-gerado.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">EXECUÇÃO</div>
+              <div class="func-badge">meu dia</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Dia do manutentor</div>
+              <div class="func-desc">Lista das atividades com atualização de status.</div>
+            </div>
+          </article>
+
+
+          <article class="func-card card-usuarios" data-card="usuarios">
+            <div class="card-illustration"><img src="usuarios.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">EQUIPE</div>
+              <div class="func-badge">usuários</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Usuários</div>
+              <div class="func-desc">Gestão de manutentores, gestores, perfis e acessos do sistema.</div>
+            </div>
+          </article>
+
+          <article class="func-card card-config" data-card="regras">
+            <div class="card-illustration"><img src="configuracao.svg" alt=""></div>
+            <div class="func-card-top">
+              <div class="func-tag">REGRAS</div>
+              <div class="func-badge">configuração</div>
+            </div>
+            <div class="func-card-body">
+              <div class="func-title">Configurar prioridades</div>
+              <div class="func-desc">Setor, área, prioridade, geração e dados de teste.</div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <button id="carouselNext" class="carousel-nav" type="button">›</button>
+    </section>
+
+    <section id="dashboardSection" class="dashboard-section">
+      <div class="section-box">
+        <div class="section-header">
+          <div>
+            <h2>Pendências do setor</h2>
+            <div id="selectedSectorName" class="sector-name">Selecione UPGR ou UPA no card acima</div>
+            <div class="section-subtitle">
+              Escolha o status para abrir a lista detalhada das pendências.
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <div class="filter-box">
+            <label for="sectorFilter">Setor</label>
+            <select id="sectorFilter">
+              <option value="">Selecione setor</option>
+              <option value="UPGR">UPGR</option>
+              <option value="UPA">UPA</option>
+            </select>
+          </div>
+
+          <div class="filter-box">
+            <label for="areaFilter">Filtrar por área do setor</label>
+            <select id="areaFilter">
+              <option value="">Todas as áreas</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="statusGrid" class="status-grid"></div>
+
+        <div class="action-row">
+          <button id="btnOpenStatusList" class="btn btn-primary" type="button">Ver lista: Abertas</button>
+        </div>
+
+        <div id="statusChipRow" class="chip-row"></div>
+
+        <div id="taskCarouselWrap" class="task-carousel-wrap">
+          <button id="taskPrev" class="carousel-nav small" type="button">‹</button>
+          <div id="taskCarouselTrack" class="task-carousel-track"></div>
+          <button id="taskNext" class="carousel-nav small" type="button">›</button>
+        </div>
+
+        <div id="taskDots" class="carousel-dots"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="state.js"></script>
+  <script src="carousel.js"></script>
+  <script src="dashboard.js"></script>
+  <script src="tasks.js"></script>
+  <script src="app.js"></script>
+
+
+
+<script id="patch-5200-app-real">
+document.addEventListener('DOMContentLoaded', function(){
+  const shell = document.querySelector('.carousel-shell');
+  const track = document.getElementById('mainCarouselTrack');
+  const prev = document.getElementById('carouselPrev');
+  const next = document.getElementById('carouselNext');
+  if(!shell || !track) return;
+
+  const cards = Array.from(track.children);
+
+  function currentIndex(){
+    const center = shell.scrollLeft + shell.clientWidth / 2;
+    let best = 0, bestDist = Infinity;
+    cards.forEach((card, idx) => {
+      const cx = card.offsetLeft + card.offsetWidth / 2;
+      const d = Math.abs(cx - center);
+      if(d < bestDist){ bestDist = d; best = idx; }
+    });
+    return best;
+  }
+
+  function applyActive(){
+    const idx = currentIndex();
+    cards.forEach((card, i) => card.classList.toggle('active', i === idx));
+  }
+
+  function goToIndex(idx){
+    idx = Math.max(0, Math.min(cards.length - 1, idx));
+    const card = cards[idx];
+    if(!card) return;
+    const left = card.offsetLeft - (shell.clientWidth - card.offsetWidth) / 2;
+    shell.scrollTo({ left, behavior: 'smooth' });
+    setTimeout(applyActive, 260);
+  }
+
+  let timer = null;
+  shell.addEventListener('scroll', function(){
+    if(timer) clearTimeout(timer);
+    timer = setTimeout(applyActive, 60);
+  }, {passive:true});
+
+  if(prev) prev.addEventListener('click', function(){ goToIndex(currentIndex() - 1); });
+  if(next) next.addEventListener('click', function(){ goToIndex(currentIndex() + 1); });
+
+  setTimeout(function(){ goToIndex(0); }, 120);
+});
+</script>
+
+</body>
+</html>
